@@ -7,7 +7,7 @@ Related publications:
 * [GuideAutomator: Automated User Manual Generation with Markdown](https://repositorio.ufba.br/ri/bitstream/ri/20947/1/monografia-allan-versao-final.pdf) -- Allan Oliveira's bachelor thesis
 * [GuideAutomator: Automated User Manual Generation with Markdown](https://rodrigorgs.github.io/files/cbsoft2016-tools.pdf) -- paper presented at CBSoft 2016 (Tools Track)
 
-## Instalação
+## Instalation
 * Python
 * * https://www.python.org/downloads/source/
 * Python Libraries
