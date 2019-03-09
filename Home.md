@@ -1,0 +1,28 @@
+Welcome to the guide-automator-mobile wiki!
+
+GuideAutomator was proposed by professor Rodrigo Souza and originally implemented by Allan Oliveira as part of his Bachelor's thesis. The project is being developed in the context of aSide, a research group at the Federal University of Bahia specialized in software design and evolution.
+
+Related publications:
+* GuideAutomator: Continuous Delivery of End User Documentation -- paper accepted at ICSE 2017, NIER Track (New Ideas and Emerging Results)
+* GuideAutomator: Automated User Manual Generation with Markdown -- Allan Oliveira's bachelor thesis
+* GuideAutomator: Automated User Manual Generation with Markdown -- paper presented at CBSoft 2016 (Tools Track)
+
+## Instalação
+* Python
+* * https://www.python.org/downloads/source/
+* Python Library
+* * pytest, IPython.
+* Appium Desktop
+* * https://github.com/appium/appium-desktop/releases
+* Jupyter notebook
+* * https://jupyter.org/install
+* ADB
+* * https://developer.android.com/studio/command-line/
+
+## Getting Started
+Description: GuideAutomatorMobile use the code blocks from jupyter notebook to process and generate manual form the app to be documents. You need to connect with your phone using appium in order do generate the document.
+**Exemple:**
+
+Appium selector: You need to take  the selectors from Appium to use then in you script.
+
+Jupyter notebook with the selectors from Appium.
