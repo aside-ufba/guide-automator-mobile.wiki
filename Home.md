@@ -10,7 +10,7 @@ Related publications:
 ## Instalação
 * Python
 * * https://www.python.org/downloads/source/
-* Python Library
+* Python Libraries
 * * pytest, IPython.
 * Appium Desktop
 * * https://github.com/appium/appium-desktop/releases
