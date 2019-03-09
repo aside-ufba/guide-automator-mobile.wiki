@@ -23,6 +23,8 @@ Related publications:
 Description: GuideAutomatorMobile use the code blocks from jupyter notebook to process and generate manual form the app to be documents. You need to connect with your phone using appium in order do generate the document.
 **Exemple:**
 
+![Captura de tela de 2019-03-09 20-40-55](https://user-images.githubusercontent.com/8061594/54078797-58512880-42ad-11e9-9f01-a77295ca8d5d.png)
+
 Appium selector: You need to take  the selectors from Appium to use then in you script.
 
 Jupyter notebook with the selectors from Appium.
