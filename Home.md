@@ -28,4 +28,7 @@ Description: GuideAutomatorMobile use the code blocks from jupyter notebook to p
 Appium selector: You need to take  the selectors from Appium to use then in you script.
 
 Jupyter notebook with the selectors from Appium.
+
+![Captura de tela de 2019-03-09 20-42-00](https://user-images.githubusercontent.com/8061594/54078806-774fba80-42ad-11e9-9056-ac53ee86f1e2.png)
+
 ***
