@@ -31,4 +31,9 @@ Jupyter notebook with the selectors from Appium.
 
 ![Captura de tela de 2019-03-09 20-42-00](https://user-images.githubusercontent.com/8061594/54078806-774fba80-42ad-11e9-9056-ac53ee86f1e2.png)
 
-***
+In the part number one you can see the markdown part created
+In the number 2 is a function from GuideAutomatorMobile using the selectors from Appium.
+And in the number 3 is the output image process by the GuideAutomator Mobile.
+
+## Commands
+That is a list with all the commands implemented in the GuideAutomator Mobile.
