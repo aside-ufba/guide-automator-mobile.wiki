@@ -34,29 +34,18 @@ Jupyter notebook with the selectors from Appium.
 In the part number one you can see the markdown part created, in the number 2 is a function from GuideAutomatorMobile using the selectors from Appium and the number 3 is the output image process by the GuideAutomator Mobile.
 
 ## Commands
-That is a list with all the commands implemented in the GuideAutomator Mobile.
+Basic commands from GuideAutomator Mobile
+* **init()** - Initializes a new session on the target smartphone using Appium.
+* **clickById(id)** - Click an element on the screen of the through the 'id' selector..
+* **clickByAccessibilityId(accessibilityId)** - Click an element on the screen through the 'accessibilityId' selector.
+* **clickByXPath(xpath)** - Click an element on the screen through the 'xpath' selector.
+* **sendKeysById(id, text)** - It finds a text field through the 'id' selector and fills it with the value of the 'text' parameter.
+* **sendKeysByAccessibilityId(accessibilityId, text)** - Finds a text field through the 'accessibilityId' selector and fills it with the value of the 'text' parameter.
+* **getTextById(id)** - Retrieves the text of a label through its 'id' attribute.
+* **getTextByAccessibilityId(accessibilityId)** - Retrieves the text of a label through its 'accessibilityId' attribute.
+* **getTextByXpath(xpath)** - Swipe the screen to the desired element via its 'xpath' attribute.
+* **scrolltoElementById(id)** - Swipe the screen to the desired element via its 'id' attribute.
+* **scrolltoElementByAccessibilityId(accessibilityId)** - Swipe the screen to the desired element via its 'accessibilityId' attribute.
+* **scrolltoElementByXpath(xpath)** - Swipe the screen to the desired element via its 'xpath' attribute.
+* **quit()** - Ends the GuideAutomator session with Appium.
 
-`
- - init()      - Initializes a new session on the target smartphone using Appium.
-`
-
-
-\begin{longtable}{| p{.40\textwidth} | p{.50\textwidth} |}
-\caption{Comandos de básicos GuideAutomator Mobile} \\
-\hline
-\textbf{Comando} & \textbf{Descrição} \\
-\hline
- & Inicializa uma nova sessão no smartfone destino usando o Appium. \\ \hline
-clickById(id) & Clica em um elemento na tela do através do seletor ``id''.  \\ \hline
-clickByAccessibilityId (accessibilityId) & Clica em um elemento na tela do através do seletor ``accessibilityId''. \\ \hline
-clickByXPath(xpath) & Clica em um elemento na tela do através do seletor ``xpath''. \\ \hline
-sendKeysById(id, text) & Encontra um campo de texto através do seletor ``id'' e o preenche através com o valor da parâmetro ``text''. \\ \hline
-sendKeysByAccessibilityId (accessibilityId, text) & Encontra um campo de texto através do seletor ``accessibilityId'' e o preenche através com o valor da parâmetro ``text''. \\ \hline
-getTextById(id) & Recupera o texto de um label através do seu atributo ``id''. \\ \hline
-getTextByAccessibilityId (accessibilityId) & Recupera o texto de um label através do seu atributo ``accessibilityId''. \\ \hline
-getTextByXpath(xpath) & Recupera o texto de um label através do seu atributo ``xpath''. \\ \hline
-scrolltoElementById(id) & Desliza a tela até o elemento desejado através do seu atributo ``id''. \\ \hline
-scrolltoElementByAccessibilityId (accessibilityId) & Desliza a tela até o elemento desejado através do seu atributo ``accessibilityId''. \\ \hline
-scrolltoElementByXpath(xpath) & Desliza a tela até o elemento desejado através do seu atributo ``xpath''. \\ \hline
-quit() & Finaliza a sessão do GuideAutomator com o Appium. \\ \hline
-\end{longtable}
