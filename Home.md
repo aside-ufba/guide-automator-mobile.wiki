@@ -49,4 +49,4 @@ Basic commands from GuideAutomator Mobile
 * **scrolltoElementByXpath(xpath)** - Swipe the screen to the desired element via its 'xpath' attribute.
 * **quit()** - Ends the GuideAutomator session with Appium.
 
-You can see the list with all commands of the GuideAutomator Mobile in the source code in the repository.
+You can find the list with all commands of the GuideAutomator Mobile in the source code in the repository.
