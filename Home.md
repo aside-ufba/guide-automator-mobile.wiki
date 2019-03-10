@@ -36,12 +36,17 @@ In the part number one you can see the markdown part created, in the number 2 is
 ## Commands
 That is a list with all the commands implemented in the GuideAutomator Mobile.
 
+`
+ - init()      - Initializes a new session on the target smartphone using Appium.
+`
+
+
 \begin{longtable}{| p{.40\textwidth} | p{.50\textwidth} |}
 \caption{Comandos de básicos GuideAutomator Mobile} \\
 \hline
 \textbf{Comando} & \textbf{Descrição} \\
 \hline
-init() & Inicializa uma nova sessão no smartfone destino usando o Appium. \\ \hline
+ & Inicializa uma nova sessão no smartfone destino usando o Appium. \\ \hline
 clickById(id) & Clica em um elemento na tela do através do seletor ``id''.  \\ \hline
 clickByAccessibilityId (accessibilityId) & Clica em um elemento na tela do através do seletor ``accessibilityId''. \\ \hline
 clickByXPath(xpath) & Clica em um elemento na tela do através do seletor ``xpath''. \\ \hline
